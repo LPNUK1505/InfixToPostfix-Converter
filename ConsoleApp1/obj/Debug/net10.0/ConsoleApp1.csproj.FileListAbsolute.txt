@@ -1,0 +1,28 @@
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+c:\CSharp Projects\RevPolNot Project\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\CSharp Projects\InfixPostfixCalculator\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
